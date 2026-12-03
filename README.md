@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1277-count-square-submatrices-with-all-ones](https://github.com/Nishit1909/Leetcode_solutions/tree/master/1277-count-square-submatrices-with-all-ones) |
 | [1340-jump-game-v](https://github.com/Nishit1909/Leetcode_solutions/tree/master/1340-jump-game-v) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Nishit1909/Leetcode_solutions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
+| [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Nishit1909/Leetcode_solutions/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Nishit1909/Leetcode_solutions/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3364-minimum-positive-sum-subarray](https://github.com/Nishit1909/Leetcode_solutions/tree/master/3364-minimum-positive-sum-subarray) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Nishit1909/Leetcode_solutions/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
@@ -45,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Nishit1909/Leetcode_solutions/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Nishit1909/Leetcode_solutions/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/Nishit1909/Leetcode_solutions/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/Nishit1909/Leetcode_solutions/tree/master/3863-minimum-operations-to-sort-a-string) |
@@ -77,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/Nishit1909/Leetcode_solutions/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0141-linked-list-cycle](https://github.com/Nishit1909/Leetcode_solutions/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Nishit1909/Leetcode_solutions/tree/master/0142-linked-list-cycle-ii) |
+| [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Nishit1909/Leetcode_solutions/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 ## Linked List
 |  |
 | ------- |
