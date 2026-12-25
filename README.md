@@ -128,4 +128,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Nishit1909/Leetcode_solutions/tree/master/0017-letter-combinations-of-a-phone-number) |
+## Database
+|  |
+| ------- |
+| [0183-customers-who-never-order](https://github.com/Nishit1909/Leetcode_solutions/tree/master/0183-customers-who-never-order) |
 <!---LeetCode Topics End-->
