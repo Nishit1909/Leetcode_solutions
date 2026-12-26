@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Nishit1909/Leetcode_solutions/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3364-minimum-positive-sum-subarray](https://github.com/Nishit1909/Leetcode_solutions/tree/master/3364-minimum-positive-sum-subarray) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Nishit1909/Leetcode_solutions/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3842-toggle-light-bulbs](https://github.com/Nishit1909/Leetcode_solutions/tree/master/3842-toggle-light-bulbs) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -55,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Nishit1909/Leetcode_solutions/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [3842-toggle-light-bulbs](https://github.com/Nishit1909/Leetcode_solutions/tree/master/3842-toggle-light-bulbs) |
 ## Combinatorics
 |  |
 | ------- |
@@ -74,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1340-jump-game-v](https://github.com/Nishit1909/Leetcode_solutions/tree/master/1340-jump-game-v) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Nishit1909/Leetcode_solutions/tree/master/2567-minimum-score-by-changing-two-elements) |
+| [3842-toggle-light-bulbs](https://github.com/Nishit1909/Leetcode_solutions/tree/master/3842-toggle-light-bulbs) |
 ## Hash Table
 |  |
 | ------- |
@@ -82,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/Nishit1909/Leetcode_solutions/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Nishit1909/Leetcode_solutions/tree/master/0142-linked-list-cycle-ii) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Nishit1909/Leetcode_solutions/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
+| [3842-toggle-light-bulbs](https://github.com/Nishit1909/Leetcode_solutions/tree/master/3842-toggle-light-bulbs) |
 ## Linked List
 |  |
 | ------- |
